@@ -1,4 +1,5 @@
 # Markowitz Portfolio Optimization
+<img width="950" height="622" alt="Simulação das Carteiras" src="https://github.com/user-attachments/assets/b113a9ce-f181-48cb-9bed-4b321a3452ee" />
 
 Este projeto implementa uma otimização de portfólio baseada no modelo média-variância de **Markowitz**, utilizando dados históricos de ações obtidos via **Yahoo Finance**.
 
